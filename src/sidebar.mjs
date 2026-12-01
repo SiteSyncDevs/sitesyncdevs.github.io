@@ -33,6 +33,7 @@ const FOLDER_LABELS = {
   upgrade: 'Upgrade SiteSync',
   rbac: 'Access control (RBAC)',
   'audit-logging': 'Audit logging',
+  'migrate-to-8-3': 'Move to Ignition 8.3',
 };
 
 const humanize = (seg) =>
