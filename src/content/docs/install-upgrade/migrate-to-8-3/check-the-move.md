@@ -27,6 +27,6 @@ Start with Inductive's system health checks in the [8.1 to 8.3 Upgrade Guide](ht
 - **The projects show "View Not Found".** Restart the gateway after importing the projects.
 - **No devices, or an empty site list.** SiteSync didn't find the 8.1 data. See the caution at the end of [Move to a new 8.3 gateway](/install-upgrade/migrate-to-8-3/move-to-new-gateway/).
 - **SiteSync shows as quarantined or disabled.** Its certificate or license wasn't accepted. Accept them on **Platform › Modules** and restart the gateway.
-- **Postgres doesn't connect.** Check the new server can reach the database host and port, then restart the SiteSync module.
+- **Postgres doesn't connect.** Check the new server can reach the database host and port, then restart the gateway.
 
 Contact [support@sitesync.cloud](mailto:support@sitesync.cloud) with the gateway log if a check fails.

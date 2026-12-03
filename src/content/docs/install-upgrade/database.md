@@ -24,12 +24,12 @@ SiteSync keeps its sites, devices, device profiles, tag paths and user settings 
 3. In the SiteSync app, go to **Settings › Database**.
 4. Turn on **Use an external Postgres database** and enter the connection string:
    `jdbc:postgresql://host:5432/database?user=username&password=password`
-5. Save, then restart the gateway, or restart the SiteSync module from **Platform › Modules** (8.3) or **Config › Modules** (8.1).
+5. Save, then restart the gateway. On 8.1 you can restart just the SiteSync module from **Config › Modules** instead. Ignition 8.3 can't restart a single module, so restart the gateway.
 
 On that first start, SiteSync creates its tables, the root site and the standard device profiles in the database. **Settings › Database** shows **Connection successful**, and the gateway log shows `Successfully connected to Postgres database`.
 
 The logging and messages databases stay in SQLite on the gateway, even with Postgres.
 
 :::note
-If the database can't be reached when the gateway starts, SiteSync won't load its data. Once the database is back, restart the SiteSync module.
+If the database can't be reached when the gateway starts, SiteSync won't load its data. Once the database is back, restart the gateway (on 8.1, restarting the SiteSync module is enough).
 :::
